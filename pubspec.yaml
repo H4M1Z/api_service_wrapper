@@ -1,0 +1,22 @@
+name: api_service_wrapper
+description: " A customizable API wrapper around Dio."
+version: 0.0.1
+homepage: https://github.com/H4M1Z/api_service_wrapper.git
+repository: https://github.com/H4M1Z/api_service_wrapper.git
+
+environment:
+  sdk: ^3.7.0-323.0.dev
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.9.0
+  dio_cache_interceptor: ^4.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
